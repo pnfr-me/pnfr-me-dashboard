@@ -31,7 +31,7 @@ jobs:
         run: |
           mkdir -p site
           if [ -n "$SCHOOLS_CSV" ]; then printf '%s\n' "$SCHOOLS_CSV" > schools.csv; fi
-          python kobo_etl.py --schools schools.csv --public --out site/dashboard_data.json --js site/dashboard_data.js
+          python kobo_etl.py --schools schools.csv --public --all-records --out site/dashboard_data.json --js site/dashboard_data.js
           cp index.html site/
       - uses: actions/upload-pages-artifact@v3
         with:
