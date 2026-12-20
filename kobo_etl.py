@@ -22,6 +22,8 @@ Options
     --verified-only  keep only records with Kobo validation status "Approved"
     --public         verified records only, treatment schools only, no study group,
                      no teacher codes: for a dashboard open to the public
+    --all-records    with --public: show records as soon as they are submitted,
+                     without waiting for approval; records marked "Not approved" stay out
 
 The study group (arm) is read from schools.csv. Keep that file, and the
 output, on the data team's side: field users must not see the arm.
@@ -87,6 +89,11 @@ def approved(r):
     return isinstance(v, dict) and v.get('uid') == 'validation_status_approved'
 
 
+def rejected(r):
+    v = r.get('_validation_status') or {}
+    return isinstance(v, dict) and v.get('uid') == 'validation_status_not_approved'
+
+
 def num(x):
     try:
         return float(x)
@@ -132,9 +139,13 @@ def avg(xs):
 
 
 # ---------------------------------------------------------------- build
-def build(schools_csv, forms, cefr_csv=None, weeks=7, as_of=None, verified_only=False, public=False):
+def build(schools_csv, forms, cefr_csv=None, weeks=7, as_of=None, verified_only=False, public=False, all_records=False):
     as_of = as_of or dt.date.today()
-    if verified_only or public:
+    if all_records:
+        verified_only = False                    # show records as soon as they are submitted,
+        forms = {k: [r for r in v if not rejected(r)] for k, v in forms.items()}   # except those marked "Not approved"
+    elif verified_only or public:
+        verified_only = True
         forms = {k: [r for r in v if approved(r)] for k, v in forms.items()}
     last_monday = monday(as_of) - dt.timedelta(days=7)          # last complete week
     week_list = [last_monday - dt.timedelta(days=7 * i) for i in range(weeks - 1, -1, -1)]
@@ -273,7 +284,7 @@ def build(schools_csv, forms, cefr_csv=None, weeks=7, as_of=None, verified_only=
         cpd = [c for c in cpd if c['code'] in schools]
 
     return {'generated': 'kobo', 'asOf': as_of.strftime('%d %B %Y'), 'weeks': [w.strftime('%d %b') for w in week_list],
-            'verified': bool(verified_only or public), 'public': bool(public), 'has': has, 'cpd': cpd,
+            'verified': bool(verified_only), 'public': bool(public), 'has': has, 'cpd': cpd,
             'schools': list(schools.values()),
             'pipeline': [
                 {'k': 'End-of-unit tests', 'by': 'Teacher, school', 'sys': 'CAMIS where available, else project MIS', 'st': 'Not yet captured', 'c': 'p-warn'},
@@ -294,8 +305,9 @@ if __name__ == '__main__':
     ap.add_argument('--js', default='dashboard_data.js', help='same data as a script, so index.html also works when opened by double-click')
     ap.add_argument('--verified-only', action='store_true', help='keep only records approved in Kobo')
     ap.add_argument('--public', action='store_true', help='verified, treatment schools only, no study group')
+    ap.add_argument('--all-records', action='store_true', help='with --public: show records as soon as they are submitted, without waiting for approval (records marked "Not approved" stay out)')
     a = ap.parse_args()
-    data = build(a.schools, load_forms(a.local), a.cefr, verified_only=a.verified_only, public=a.public)
+    data = build(a.schools, load_forms(a.local), a.cefr, verified_only=a.verified_only, public=a.public, all_records=a.all_records)
     json.dump(data, open(a.out, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     if a.js:
         open(a.js, 'w', encoding='utf-8').write('window.DASHBOARD_DATA=' + json.dumps(data, ensure_ascii=False) + ';\n')
