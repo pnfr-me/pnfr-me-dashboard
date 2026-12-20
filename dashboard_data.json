@@ -1,0 +1,11724 @@
+{
+ "generated": "kobo",
+ "asOf": "20 December 2026",
+ "weeks": [
+  "26 Oct",
+  "02 Nov",
+  "09 Nov",
+  "16 Nov",
+  "23 Nov",
+  "30 Nov",
+  "07 Dec"
+ ],
+ "verified": false,
+ "public": false,
+ "has": {
+  "11": 9
+ },
+ "cpd": [
+  {
+   "code": "320203",
+   "date": "2026-11-13",
+   "held": true,
+   "led": "DOS",
+   "min": 10.0,
+   "exp": 5.0,
+   "f": 1.0,
+   "m": 4.0,
+   "part": "Low",
+   "sup": "Sector or district",
+   "gps": false,
+   "focus": [
+    "Lesson planning with the textbook",
+    "Reading, writing",
+    "Other topic"
+   ],
+   "methods": [
+    "Model lesson",
+    "Video or audio"
+   ]
+  },
+  {
+   "code": "370822",
+   "date": "2026-11-13",
+   "held": false,
+   "led": null,
+   "min": null,
+   "exp": null,
+   "f": null,
+   "m": null,
+   "part": null,
+   "sup": null,
+   "gps": true,
+   "focus": [],
+   "methods": []
+  },
+  {
+   "code": "520629",
+   "date": "2026-11-13",
+   "held": true,
+   "led": "SEO or district officer",
+   "min": 30.0,
+   "exp": 4.0,
+   "f": 2.0,
+   "m": 2.0,
+   "part": "High",
+   "sup": "None",
+   "gps": true,
+   "focus": [
+    "Understanding, vocabulary",
+    "Reading, writing",
+    "Learner participation"
+   ],
+   "methods": [
+    "Textbook or guide study",
+    "Group discussion"
+   ]
+  },
+  {
+   "code": "510704",
+   "date": "2026-11-13",
+   "held": true,
+   "led": "Head teacher",
+   "min": 80.0,
+   "exp": 6.0,
+   "f": 4.0,
+   "m": 2.0,
+   "part": "Medium",
+   "sup": "None",
+   "gps": true,
+   "focus": [
+    "Lesson planning with the textbook"
+   ],
+   "methods": [
+    "Group discussion"
+   ]
+  },
+  {
+   "code": "271205",
+   "date": "2026-11-13",
+   "held": true,
+   "led": "French teacher of the school",
+   "min": 60.0,
+   "exp": 15.0,
+   "f": 12.0,
+   "m": 3.0,
+   "part": "Medium",
+   "sup": "Sector or district",
+   "gps": false,
+   "focus": [
+    "Other topic"
+   ],
+   "methods": [
+    "Group discussion"
+   ]
+  },
+  {
+   "code": "121006",
+   "date": "2026-11-13",
+   "held": true,
+   "led": "French teacher of the school",
+   "min": 80.0,
+   "exp": 9.0,
+   "f": 8.0,
+   "m": 1.0,
+   "part": "High",
+   "sup": "None",
+   "gps": false,
+   "focus": [
+    "Other topic"
+   ],
+   "methods": [
+    "Other method"
+   ]
+  },
+  {
+   "code": "430602",
+   "date": "2026-11-13",
+   "held": true,
+   "led": "French teacher of the school",
+   "min": 60.0,
+   "exp": 6.0,
+   "f": 2.0,
+   "m": 4.0,
+   "part": "Medium",
+   "sup": "REB / RTB",
+   "gps": false,
+   "focus": [
+    "Understanding, vocabulary",
+    "Speaking, pronunciation",
+    "Learner participation"
+   ],
+   "methods": [
+    "Model lesson"
+   ]
+  },
+  {
+   "code": "520629",
+   "date": "2026-11-20",
+   "held": true,
+   "led": "French teacher of the school",
+   "min": 40.0,
+   "exp": 7.0,
+   "f": 2.0,
+   "m": 3.0,
+   "part": "High",
+   "sup": "None",
+   "gps": true,
+   "focus": [
+    "Other topic"
+   ],
+   "methods": [
+    "Group discussion",
+    "Video or audio"
+   ]
+  },
+  {
+   "code": "430602",
+   "date": "2026-11-27",
+   "held": true,
+   "led": "French teacher of the school",
+   "min": 60.0,
+   "exp": 6.0,
+   "f": 2.0,
+   "m": 4.0,
+   "part": "Medium",
+   "sup": "REB / RTB",
+   "gps": false,
+   "focus": [
+    "Lesson planning with the textbook"
+   ],
+   "methods": [
+    "Textbook or guide study"
+   ]
+  }
+ ],
+ "schools": [
+  {
+   "code": "570905",
+   "name": "GS Nyirarukobwa",
+   "province": "Eastern",
+   "district": "Bugesera",
+   "levels": [
+    "P",
+    "S"
+   ],
+   "arm": 1,
+   "location": "",
+   "gps": false,
+   "weekly": [
+    {
+     "week": "2026-10-26",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-02",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-09",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-16",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-23",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-30",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-12-07",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "support": [],
+   "cefr": {},
+   "readiness": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "obs": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "quality": [
+    {
+     "c": "01",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "02",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "03",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "04",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "06",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "09",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10A",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10B",
+     "exp": 7,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    }
+   ],
+   "actions": {
+    "open": 0,
+    "progress": 0,
+    "closed": 0
+   },
+   "contam": null,
+   "lastForm": "—"
+  },
+  {
+   "code": "530702",
+   "name": "GS Kiziguro TSS",
+   "province": "Eastern",
+   "district": "Gatsibo",
+   "levels": [
+    "S",
+    "T"
+   ],
+   "arm": 1,
+   "location": "",
+   "gps": false,
+   "weekly": [
+    {
+     "week": "2026-10-26",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-02",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-09",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-16",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-23",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-30",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-12-07",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "support": [],
+   "cefr": {},
+   "readiness": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "obs": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "quality": [
+    {
+     "c": "01",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "02",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "03",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "04",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "06",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "09",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10A",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10B",
+     "exp": 7,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    }
+   ],
+   "actions": {
+    "open": 0,
+    "progress": 0,
+    "closed": 0
+   },
+   "contam": null,
+   "lastForm": "—"
+  },
+  {
+   "code": "540310",
+   "name": "Institut Don Bosco Kabarondo TSS",
+   "province": "Eastern",
+   "district": "Kayonza",
+   "levels": [
+    "S",
+    "T"
+   ],
+   "arm": 1,
+   "location": "",
+   "gps": false,
+   "weekly": [
+    {
+     "week": "2026-10-26",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-02",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-09",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-16",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-23",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-30",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-12-07",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "support": [],
+   "cefr": {},
+   "readiness": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "obs": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "quality": [
+    {
+     "c": "01",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "02",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "03",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "04",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "06",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "09",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10A",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10B",
+     "exp": 7,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    }
+   ],
+   "actions": {
+    "open": 0,
+    "progress": 0,
+    "closed": 0
+   },
+   "contam": null,
+   "lastForm": "—"
+  },
+  {
+   "code": "540705",
+   "name": "GS Rwisirabo",
+   "province": "Eastern",
+   "district": "Kayonza",
+   "levels": [
+    "P",
+    "S"
+   ],
+   "arm": 1,
+   "location": "",
+   "gps": false,
+   "weekly": [
+    {
+     "week": "2026-10-26",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-02",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-09",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-16",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-23",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-30",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-12-07",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "support": [],
+   "cefr": {},
+   "readiness": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "obs": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "quality": [
+    {
+     "c": "01",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "02",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "03",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "04",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "06",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "09",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10A",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10B",
+     "exp": 7,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    }
+   ],
+   "actions": {
+    "open": 0,
+    "progress": 0,
+    "closed": 0
+   },
+   "contam": null,
+   "lastForm": "—"
+  },
+  {
+   "code": "550813",
+   "name": "Musaza TSS",
+   "province": "Eastern",
+   "district": "Kirehe",
+   "levels": [
+    "S",
+    "T"
+   ],
+   "arm": 1,
+   "location": "",
+   "gps": false,
+   "weekly": [
+    {
+     "week": "2026-10-26",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-02",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-09",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-16",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-23",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-30",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-12-07",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "support": [],
+   "cefr": {},
+   "readiness": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "obs": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "quality": [
+    {
+     "c": "01",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "02",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "03",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "04",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "06",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "09",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10A",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10B",
+     "exp": 7,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    }
+   ],
+   "actions": {
+    "open": 0,
+    "progress": 0,
+    "closed": 0
+   },
+   "contam": null,
+   "lastForm": "—"
+  },
+  {
+   "code": "551204",
+   "name": "GS Migongo TSS",
+   "province": "Eastern",
+   "district": "Kirehe",
+   "levels": [
+    "S",
+    "T"
+   ],
+   "arm": 1,
+   "location": "",
+   "gps": false,
+   "weekly": [
+    {
+     "week": "2026-10-26",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-02",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-09",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-16",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-23",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-30",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-12-07",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "support": [],
+   "cefr": {},
+   "readiness": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "obs": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "quality": [
+    {
+     "c": "01",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "02",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "03",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "04",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "06",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "09",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10A",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10B",
+     "exp": 7,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    }
+   ],
+   "actions": {
+    "open": 0,
+    "progress": 0,
+    "closed": 0
+   },
+   "contam": null,
+   "lastForm": "—"
+  },
+  {
+   "code": "561001",
+   "name": "EAV Gitwe TSS",
+   "province": "Eastern",
+   "district": "Ngoma",
+   "levels": [
+    "S",
+    "T"
+   ],
+   "arm": 1,
+   "location": "",
+   "gps": false,
+   "weekly": [
+    {
+     "week": "2026-10-26",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-02",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-09",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-16",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-23",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-30",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-12-07",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "support": [],
+   "cefr": {},
+   "readiness": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "obs": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "quality": [
+    {
+     "c": "01",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "02",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "03",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "04",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "06",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "09",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10A",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10B",
+     "exp": 7,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    }
+   ],
+   "actions": {
+    "open": 0,
+    "progress": 0,
+    "closed": 0
+   },
+   "contam": null,
+   "lastForm": "—"
+  },
+  {
+   "code": "561205",
+   "name": "GS Muhurire",
+   "province": "Eastern",
+   "district": "Ngoma",
+   "levels": [
+    "P",
+    "S"
+   ],
+   "arm": 1,
+   "location": "",
+   "gps": false,
+   "weekly": [
+    {
+     "week": "2026-10-26",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-02",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-09",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-16",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-23",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-30",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-12-07",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "support": [],
+   "cefr": {},
+   "readiness": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "obs": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "quality": [
+    {
+     "c": "01",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "02",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "03",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "04",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "06",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "09",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10A",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10B",
+     "exp": 7,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    }
+   ],
+   "actions": {
+    "open": 0,
+    "progress": 0,
+    "closed": 0
+   },
+   "contam": null,
+   "lastForm": "—"
+  },
+  {
+   "code": "520629",
+   "name": "GS Matimba",
+   "province": "Eastern",
+   "district": "Nyagatare",
+   "levels": [
+    "P",
+    "S"
+   ],
+   "arm": 1,
+   "location": "",
+   "gps": true,
+   "weekly": [
+    {
+     "week": "2026-10-26",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-02",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-09",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-16",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-23",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-30",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-12-07",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "support": [],
+   "cefr": {},
+   "readiness": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "obs": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "quality": [
+    {
+     "c": "01",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "02",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "03",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "04",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "06",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "09",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10A",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10B",
+     "exp": 7,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    }
+   ],
+   "actions": {
+    "open": 0,
+    "progress": 0,
+    "closed": 0
+   },
+   "contam": null,
+   "lastForm": "—",
+   "lastCpd": "2026-11-20"
+  },
+  {
+   "code": "510704",
+   "name": "GS Nkungu",
+   "province": "Eastern",
+   "district": "Rwamagana",
+   "levels": [
+    "P",
+    "S"
+   ],
+   "arm": 1,
+   "location": "",
+   "gps": true,
+   "weekly": [
+    {
+     "week": "2026-10-26",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-02",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-09",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-16",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-23",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-30",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-12-07",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "support": [],
+   "cefr": {},
+   "readiness": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "obs": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "quality": [
+    {
+     "c": "01",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "02",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "03",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "04",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "06",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "09",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10A",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10B",
+     "exp": 7,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    }
+   ],
+   "actions": {
+    "open": 0,
+    "progress": 0,
+    "closed": 0
+   },
+   "contam": null,
+   "lastForm": "—",
+   "lastCpd": "2026-11-13"
+  },
+  {
+   "code": "121006",
+   "name": "GS Rwankuba",
+   "province": "Kigali City",
+   "district": "Gasabo",
+   "levels": [
+    "P",
+    "S"
+   ],
+   "arm": 1,
+   "location": "",
+   "gps": true,
+   "weekly": [
+    {
+     "week": "2026-10-26",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-02",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-09",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-16",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-23",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-30",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-12-07",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "support": [],
+   "cefr": {},
+   "readiness": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "obs": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "quality": [
+    {
+     "c": "01",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "02",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "03",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "04",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "06",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "09",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10A",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10B",
+     "exp": 7,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    }
+   ],
+   "actions": {
+    "open": 0,
+    "progress": 0,
+    "closed": 0
+   },
+   "contam": null,
+   "lastForm": "—",
+   "lastCpd": "2026-11-13"
+  },
+  {
+   "code": "121011",
+   "name": "Gacuriro TSS",
+   "province": "Kigali City",
+   "district": "Gasabo",
+   "levels": [
+    "S",
+    "T"
+   ],
+   "arm": 1,
+   "location": "",
+   "gps": false,
+   "weekly": [
+    {
+     "week": "2026-10-26",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-02",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-09",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-16",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-23",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-30",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-12-07",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "support": [],
+   "cefr": {},
+   "readiness": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "obs": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "quality": [
+    {
+     "c": "01",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "02",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "03",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "04",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "06",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "09",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10A",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10B",
+     "exp": 7,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    }
+   ],
+   "actions": {
+    "open": 0,
+    "progress": 0,
+    "closed": 0
+   },
+   "contam": null,
+   "lastForm": "—"
+  },
+  {
+   "code": "130208",
+   "name": "GS Gatenga I",
+   "province": "Kigali City",
+   "district": "Kicukiro",
+   "levels": [
+    "P",
+    "S"
+   ],
+   "arm": 1,
+   "location": "",
+   "gps": false,
+   "weekly": [
+    {
+     "week": "2026-10-26",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-02",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-09",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-16",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-23",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-30",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-12-07",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "support": [],
+   "cefr": {},
+   "readiness": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "obs": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "quality": [
+    {
+     "c": "01",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "02",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "03",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "04",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "06",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "09",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10A",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10B",
+     "exp": 7,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    }
+   ],
+   "actions": {
+    "open": 0,
+    "progress": 0,
+    "closed": 0
+   },
+   "contam": null,
+   "lastForm": "—"
+  },
+  {
+   "code": "110406",
+   "name": "GS Kimisagara",
+   "province": "Kigali City",
+   "district": "Nyarugenge",
+   "levels": [
+    "P",
+    "S"
+   ],
+   "arm": 1,
+   "location": "",
+   "gps": false,
+   "weekly": [
+    {
+     "week": "2026-10-26",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-02",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-09",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-16",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-23",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-30",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-12-07",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "support": [],
+   "cefr": {},
+   "readiness": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "obs": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "quality": [
+    {
+     "c": "01",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "02",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "03",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "04",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "06",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "09",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10A",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10B",
+     "exp": 7,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    }
+   ],
+   "actions": {
+    "open": 0,
+    "progress": 0,
+    "closed": 0
+   },
+   "contam": null,
+   "lastForm": "—"
+  },
+  {
+   "code": "440904",
+   "name": "GS Kinoni",
+   "province": "Northern",
+   "district": "Burera",
+   "levels": [
+    "P",
+    "S"
+   ],
+   "arm": 1,
+   "location": "",
+   "gps": false,
+   "weekly": [
+    {
+     "week": "2026-10-26",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-02",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-09",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-16",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-23",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-30",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-12-07",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "support": [],
+   "cefr": {},
+   "readiness": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "obs": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "quality": [
+    {
+     "c": "01",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "02",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "03",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "04",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "06",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "09",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10A",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10B",
+     "exp": 7,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    }
+   ],
+   "actions": {
+    "open": 0,
+    "progress": 0,
+    "closed": 0
+   },
+   "contam": null,
+   "lastForm": "—"
+  },
+  {
+   "code": "420909",
+   "name": "GS Kageyo",
+   "province": "Northern",
+   "district": "Gakenke",
+   "levels": [
+    "P",
+    "S"
+   ],
+   "arm": 1,
+   "location": "",
+   "gps": false,
+   "weekly": [
+    {
+     "week": "2026-10-26",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-02",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-09",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-16",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-23",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-30",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-12-07",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "support": [],
+   "cefr": {},
+   "readiness": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "obs": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "quality": [
+    {
+     "c": "01",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "02",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "03",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "04",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "06",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "09",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10A",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10B",
+     "exp": 7,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    }
+   ],
+   "actions": {
+    "open": 0,
+    "progress": 0,
+    "closed": 0
+   },
+   "contam": null,
+   "lastForm": "—"
+  },
+  {
+   "code": "451305",
+   "name": "GS Nyinawimana",
+   "province": "Northern",
+   "district": "Gicumbi",
+   "levels": [
+    "P",
+    "S"
+   ],
+   "arm": 1,
+   "location": "",
+   "gps": false,
+   "weekly": [
+    {
+     "week": "2026-10-26",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-02",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-09",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-16",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-23",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-30",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-12-07",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "support": [],
+   "cefr": {},
+   "readiness": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "obs": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "quality": [
+    {
+     "c": "01",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "02",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "03",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "04",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "06",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "09",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10A",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10B",
+     "exp": 7,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    }
+   ],
+   "actions": {
+    "open": 0,
+    "progress": 0,
+    "closed": 0
+   },
+   "contam": null,
+   "lastForm": "—"
+  },
+  {
+   "code": "430602",
+   "name": "GS Kitabura TSS",
+   "province": "Northern",
+   "district": "Musanze",
+   "levels": [
+    "S",
+    "T"
+   ],
+   "arm": 1,
+   "location": "",
+   "gps": true,
+   "weekly": [
+    {
+     "week": "2026-10-26",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-02",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-09",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-16",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-23",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-30",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-12-07",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "support": [],
+   "cefr": {},
+   "readiness": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "obs": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "quality": [
+    {
+     "c": "01",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "02",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "03",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "04",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "06",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "09",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10A",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10B",
+     "exp": 7,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    }
+   ],
+   "actions": {
+    "open": 0,
+    "progress": 0,
+    "closed": 0
+   },
+   "contam": null,
+   "lastForm": "—",
+   "lastCpd": "2026-11-27"
+  },
+  {
+   "code": "431008",
+   "name": "GS Musanze I",
+   "province": "Northern",
+   "district": "Musanze",
+   "levels": [
+    "P",
+    "S"
+   ],
+   "arm": 1,
+   "location": "",
+   "gps": false,
+   "weekly": [
+    {
+     "week": "2026-10-26",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-02",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-09",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-16",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-23",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-30",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-12-07",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "support": [],
+   "cefr": {},
+   "readiness": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "obs": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "quality": [
+    {
+     "c": "01",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "02",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "03",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "04",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "06",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "09",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10A",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10B",
+     "exp": 7,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    }
+   ],
+   "actions": {
+    "open": 0,
+    "progress": 0,
+    "closed": 0
+   },
+   "contam": null,
+   "lastForm": "—"
+  },
+  {
+   "code": "410810",
+   "name": "Kisaro TSS",
+   "province": "Northern",
+   "district": "Rulindo",
+   "levels": [
+    "S",
+    "T"
+   ],
+   "arm": 1,
+   "location": "",
+   "gps": false,
+   "weekly": [
+    {
+     "week": "2026-10-26",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-02",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-09",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-16",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-23",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-30",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-12-07",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "support": [],
+   "cefr": {},
+   "readiness": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "obs": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "quality": [
+    {
+     "c": "01",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "02",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "03",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "04",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "06",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "09",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10A",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10B",
+     "exp": 7,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    }
+   ],
+   "actions": {
+    "open": 0,
+    "progress": 0,
+    "closed": 0
+   },
+   "contam": null,
+   "lastForm": "—"
+  },
+  {
+   "code": "411504",
+   "name": "GS Rukingu",
+   "province": "Northern",
+   "district": "Rulindo",
+   "levels": [
+    "P",
+    "S"
+   ],
+   "arm": 1,
+   "location": "",
+   "gps": false,
+   "weekly": [
+    {
+     "week": "2026-10-26",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-02",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-09",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-16",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-23",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-30",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-12-07",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "support": [],
+   "cefr": {},
+   "readiness": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "obs": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "quality": [
+    {
+     "c": "01",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "02",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "03",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "04",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "06",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "09",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10A",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10B",
+     "exp": 7,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    }
+   ],
+   "actions": {
+    "open": 0,
+    "progress": 0,
+    "closed": 0
+   },
+   "contam": null,
+   "lastForm": "—"
+  },
+  {
+   "code": "220104",
+   "name": "GS Gikonko Catholique",
+   "province": "Southern",
+   "district": "Gisagara",
+   "levels": [
+    "P",
+    "S"
+   ],
+   "arm": 1,
+   "location": "",
+   "gps": false,
+   "weekly": [
+    {
+     "week": "2026-10-26",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-02",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-09",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-16",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-23",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-30",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-12-07",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "support": [],
+   "cefr": {},
+   "readiness": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "obs": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "quality": [
+    {
+     "c": "01",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "02",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "03",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "04",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "06",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "09",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10A",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10B",
+     "exp": 7,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    }
+   ],
+   "actions": {
+    "open": 0,
+    "progress": 0,
+    "closed": 0
+   },
+   "contam": null,
+   "lastForm": "—"
+  },
+  {
+   "code": "220108",
+   "name": "Gikonko TSS",
+   "province": "Southern",
+   "district": "Gisagara",
+   "levels": [
+    "S",
+    "T"
+   ],
+   "arm": 1,
+   "location": "",
+   "gps": false,
+   "weekly": [
+    {
+     "week": "2026-10-26",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-02",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-09",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-16",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-23",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-30",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-12-07",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "support": [],
+   "cefr": {},
+   "readiness": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "obs": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "quality": [
+    {
+     "c": "01",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "02",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "03",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "04",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "06",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "09",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10A",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10B",
+     "exp": 7,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    }
+   ],
+   "actions": {
+    "open": 0,
+    "progress": 0,
+    "closed": 0
+   },
+   "contam": null,
+   "lastForm": "—"
+  },
+  {
+   "code": "240203",
+   "name": "GS Sovu",
+   "province": "Southern",
+   "district": "Huye",
+   "levels": [
+    "P",
+    "S"
+   ],
+   "arm": 1,
+   "location": "",
+   "gps": false,
+   "weekly": [
+    {
+     "week": "2026-10-26",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-02",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-09",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-16",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-23",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-30",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-12-07",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "support": [],
+   "cefr": {},
+   "readiness": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "obs": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "quality": [
+    {
+     "c": "01",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "02",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "03",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "04",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "06",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "09",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10A",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10B",
+     "exp": 7,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    }
+   ],
+   "actions": {
+    "open": 0,
+    "progress": 0,
+    "closed": 0
+   },
+   "contam": null,
+   "lastForm": "—"
+  },
+  {
+   "code": "240504",
+   "name": "GS Kinazi TSS",
+   "province": "Southern",
+   "district": "Huye",
+   "levels": [
+    "S",
+    "T"
+   ],
+   "arm": 1,
+   "location": "",
+   "gps": false,
+   "weekly": [
+    {
+     "week": "2026-10-26",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-02",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-09",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-16",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-23",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-30",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-12-07",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "support": [],
+   "cefr": {},
+   "readiness": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "obs": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "quality": [
+    {
+     "c": "01",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "02",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "03",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "04",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "06",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "09",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10A",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10B",
+     "exp": 7,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    }
+   ],
+   "actions": {
+    "open": 0,
+    "progress": 0,
+    "closed": 0
+   },
+   "contam": null,
+   "lastForm": "—"
+  },
+  {
+   "code": "280903",
+   "name": "GS Nyarubaka",
+   "province": "Southern",
+   "district": "Kamonyi",
+   "levels": [
+    "P",
+    "S"
+   ],
+   "arm": 1,
+   "location": "",
+   "gps": false,
+   "weekly": [
+    {
+     "week": "2026-10-26",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-02",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-09",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-16",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-23",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-30",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-12-07",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "support": [],
+   "cefr": {},
+   "readiness": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "obs": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "quality": [
+    {
+     "c": "01",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "02",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "03",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "04",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "06",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "09",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10A",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10B",
+     "exp": 7,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    }
+   ],
+   "actions": {
+    "open": 0,
+    "progress": 0,
+    "closed": 0
+   },
+   "contam": null,
+   "lastForm": "—"
+  },
+  {
+   "code": "280906",
+   "name": "GS Ruyanza TSS",
+   "province": "Southern",
+   "district": "Kamonyi",
+   "levels": [
+    "S",
+    "T"
+   ],
+   "arm": 1,
+   "location": "",
+   "gps": false,
+   "weekly": [
+    {
+     "week": "2026-10-26",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-02",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-09",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-16",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-23",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-30",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-12-07",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "support": [],
+   "cefr": {},
+   "readiness": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "obs": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "quality": [
+    {
+     "c": "01",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "02",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "03",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "04",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "06",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "09",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10A",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10B",
+     "exp": 7,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    }
+   ],
+   "actions": {
+    "open": 0,
+    "progress": 0,
+    "closed": 0
+   },
+   "contam": null,
+   "lastForm": "—"
+  },
+  {
+   "code": "271205",
+   "name": "GS Saint Etienne",
+   "province": "Southern",
+   "district": "Muhanga",
+   "levels": [
+    "P",
+    "S"
+   ],
+   "arm": 1,
+   "location": "",
+   "gps": true,
+   "weekly": [
+    {
+     "week": "2026-10-26",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-02",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-09",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-16",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-23",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-30",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-12-07",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "support": [],
+   "cefr": {},
+   "readiness": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "obs": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "quality": [
+    {
+     "c": "01",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "02",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "03",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "04",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "06",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "09",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10A",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10B",
+     "exp": 7,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    }
+   ],
+   "actions": {
+    "open": 0,
+    "progress": 0,
+    "closed": 0
+   },
+   "contam": null,
+   "lastForm": "—",
+   "lastCpd": "2026-11-13"
+  },
+  {
+   "code": "251104",
+   "name": "GS Mubuga",
+   "province": "Southern",
+   "district": "Nyamagabe",
+   "levels": [
+    "P",
+    "S"
+   ],
+   "arm": 1,
+   "location": "",
+   "gps": false,
+   "weekly": [
+    {
+     "week": "2026-10-26",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-02",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-09",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-16",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-23",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-30",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-12-07",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "support": [],
+   "cefr": {},
+   "readiness": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "obs": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "quality": [
+    {
+     "c": "01",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "02",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "03",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "04",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "06",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "09",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10A",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10B",
+     "exp": 7,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    }
+   ],
+   "actions": {
+    "open": 0,
+    "progress": 0,
+    "closed": 0
+   },
+   "contam": null,
+   "lastForm": "—"
+  },
+  {
+   "code": "210209",
+   "name": "GS Rwanamiza",
+   "province": "Southern",
+   "district": "Nyanza",
+   "levels": [
+    "P",
+    "S"
+   ],
+   "arm": 1,
+   "location": "",
+   "gps": false,
+   "weekly": [
+    {
+     "week": "2026-10-26",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-02",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-09",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-16",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-23",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-30",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-12-07",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "support": [],
+   "cefr": {},
+   "readiness": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "obs": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "quality": [
+    {
+     "c": "01",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "02",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "03",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "04",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "06",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "09",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10A",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10B",
+     "exp": 7,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    }
+   ],
+   "actions": {
+    "open": 0,
+    "progress": 0,
+    "closed": 0
+   },
+   "contam": null,
+   "lastForm": "—"
+  },
+  {
+   "code": "210511",
+   "name": "Nyanza TSS",
+   "province": "Southern",
+   "district": "Nyanza",
+   "levels": [
+    "S",
+    "T"
+   ],
+   "arm": 1,
+   "location": "",
+   "gps": false,
+   "weekly": [
+    {
+     "week": "2026-10-26",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-02",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-09",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-16",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-23",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-30",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-12-07",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "support": [],
+   "cefr": {},
+   "readiness": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "obs": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "quality": [
+    {
+     "c": "01",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "02",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "03",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "04",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "06",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "09",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10A",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10B",
+     "exp": 7,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    }
+   ],
+   "actions": {
+    "open": 0,
+    "progress": 0,
+    "closed": 0
+   },
+   "contam": null,
+   "lastForm": "—"
+  },
+  {
+   "code": "231103",
+   "name": "GS Mwoya",
+   "province": "Southern",
+   "district": "Nyaruguru",
+   "levels": [
+    "P",
+    "S"
+   ],
+   "arm": 1,
+   "location": "",
+   "gps": false,
+   "weekly": [
+    {
+     "week": "2026-10-26",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-02",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-09",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-16",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-23",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-30",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-12-07",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "support": [],
+   "cefr": {},
+   "readiness": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "obs": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "quality": [
+    {
+     "c": "01",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "02",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "03",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "04",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "06",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "09",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10A",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10B",
+     "exp": 7,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    }
+   ],
+   "actions": {
+    "open": 0,
+    "progress": 0,
+    "closed": 0
+   },
+   "contam": null,
+   "lastForm": "—"
+  },
+  {
+   "code": "231105",
+   "name": "Nyagisozi TSS",
+   "province": "Southern",
+   "district": "Nyaruguru",
+   "levels": [
+    "S",
+    "T"
+   ],
+   "arm": 1,
+   "location": "",
+   "gps": false,
+   "weekly": [
+    {
+     "week": "2026-10-26",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-02",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-09",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-16",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-23",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-30",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-12-07",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "support": [],
+   "cefr": {},
+   "readiness": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "obs": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "quality": [
+    {
+     "c": "01",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "02",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "03",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "04",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "06",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "09",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10A",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10B",
+     "exp": 7,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    }
+   ],
+   "actions": {
+    "open": 0,
+    "progress": 0,
+    "closed": 0
+   },
+   "contam": null,
+   "lastForm": "—"
+  },
+  {
+   "code": "260910",
+   "name": "GS Muhororo",
+   "province": "Southern",
+   "district": "Ruhango",
+   "levels": [
+    "P",
+    "S"
+   ],
+   "arm": 1,
+   "location": "",
+   "gps": false,
+   "weekly": [
+    {
+     "week": "2026-10-26",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-02",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-09",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-16",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-23",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-30",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-12-07",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "support": [],
+   "cefr": {},
+   "readiness": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "obs": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "quality": [
+    {
+     "c": "01",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "02",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "03",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "04",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "06",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "09",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10A",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10B",
+     "exp": 7,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    }
+   ],
+   "actions": {
+    "open": 0,
+    "progress": 0,
+    "closed": 0
+   },
+   "contam": null,
+   "lastForm": "—"
+  },
+  {
+   "code": "310927",
+   "name": "GS Rubengera",
+   "province": "Western",
+   "district": "Karongi",
+   "levels": [
+    "P",
+    "S"
+   ],
+   "arm": 1,
+   "location": "",
+   "gps": false,
+   "weekly": [
+    {
+     "week": "2026-10-26",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-02",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-09",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-16",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-23",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-30",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-12-07",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "support": [],
+   "cefr": {},
+   "readiness": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "obs": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "quality": [
+    {
+     "c": "01",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "02",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "03",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "04",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "06",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "09",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10A",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10B",
+     "exp": 7,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    }
+   ],
+   "actions": {
+    "open": 0,
+    "progress": 0,
+    "closed": 0
+   },
+   "contam": null,
+   "lastForm": "—"
+  },
+  {
+   "code": "351102",
+   "name": "GS Rususa",
+   "province": "Western",
+   "district": "Ngororero",
+   "levels": [
+    "P",
+    "S"
+   ],
+   "arm": 1,
+   "location": "",
+   "gps": false,
+   "weekly": [
+    {
+     "week": "2026-10-26",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-02",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-09",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-16",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-23",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-30",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-12-07",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "support": [],
+   "cefr": {},
+   "readiness": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "obs": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "quality": [
+    {
+     "c": "01",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "02",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "03",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "04",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "06",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "09",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10A",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10B",
+     "exp": 7,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    }
+   ],
+   "actions": {
+    "open": 0,
+    "progress": 0,
+    "closed": 0
+   },
+   "contam": null,
+   "lastForm": "—"
+  },
+  {
+   "code": "340206",
+   "name": "GS REGA ABPR TSS",
+   "province": "Western",
+   "district": "Nyabihu",
+   "levels": [
+    "S",
+    "T"
+   ],
+   "arm": 1,
+   "location": "",
+   "gps": false,
+   "weekly": [
+    {
+     "week": "2026-10-26",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-02",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-09",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-16",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-23",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-30",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-12-07",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "support": [],
+   "cefr": {},
+   "readiness": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "obs": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "quality": [
+    {
+     "c": "01",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "02",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "03",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "04",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "06",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "09",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10A",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10B",
+     "exp": 7,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    }
+   ],
+   "actions": {
+    "open": 0,
+    "progress": 0,
+    "closed": 0
+   },
+   "contam": null,
+   "lastForm": "—"
+  },
+  {
+   "code": "341102",
+   "name": "GS Rurembo TSS",
+   "province": "Western",
+   "district": "Nyabihu",
+   "levels": [
+    "S",
+    "T"
+   ],
+   "arm": 1,
+   "location": "",
+   "gps": false,
+   "weekly": [
+    {
+     "week": "2026-10-26",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-02",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-09",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-16",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-23",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-30",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-12-07",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "support": [],
+   "cefr": {},
+   "readiness": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "obs": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "quality": [
+    {
+     "c": "01",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "02",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "03",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "04",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "06",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "09",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10A",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10B",
+     "exp": 7,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    }
+   ],
+   "actions": {
+    "open": 0,
+    "progress": 0,
+    "closed": 0
+   },
+   "contam": null,
+   "lastForm": "—"
+  },
+  {
+   "code": "370822",
+   "name": "Mwezi TSS",
+   "province": "Western",
+   "district": "Nyamasheke",
+   "levels": [
+    "S",
+    "T"
+   ],
+   "arm": 1,
+   "location": "",
+   "gps": true,
+   "weekly": [
+    {
+     "week": "2026-10-26",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-02",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-09",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-16",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-23",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-30",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-12-07",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "support": [],
+   "cefr": {},
+   "readiness": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "obs": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "quality": [
+    {
+     "c": "01",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "02",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "03",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "04",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "06",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "09",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10A",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10B",
+     "exp": 7,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    }
+   ],
+   "actions": {
+    "open": 0,
+    "progress": 0,
+    "closed": 0
+   },
+   "contam": null,
+   "lastForm": "—",
+   "lastCpd": "2026-11-13"
+  },
+  {
+   "code": "371010",
+   "name": "GS Mbuga",
+   "province": "Western",
+   "district": "Nyamasheke",
+   "levels": [
+    "P",
+    "S"
+   ],
+   "arm": 1,
+   "location": "",
+   "gps": false,
+   "weekly": [
+    {
+     "week": "2026-10-26",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-02",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-09",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-16",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-23",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-30",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-12-07",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "support": [],
+   "cefr": {},
+   "readiness": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "obs": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "quality": [
+    {
+     "c": "01",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "02",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "03",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "04",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "06",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "09",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10A",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10B",
+     "exp": 7,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    }
+   ],
+   "actions": {
+    "open": 0,
+    "progress": 0,
+    "closed": 0
+   },
+   "contam": null,
+   "lastForm": "—"
+  },
+  {
+   "code": "330432",
+   "name": "GS Umubano",
+   "province": "Western",
+   "district": "Rubavu",
+   "levels": [
+    "P",
+    "S"
+   ],
+   "arm": 1,
+   "location": "",
+   "gps": false,
+   "weekly": [
+    {
+     "week": "2026-10-26",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-02",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-09",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-16",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-23",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-30",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-12-07",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "support": [],
+   "cefr": {},
+   "readiness": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "obs": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "quality": [
+    {
+     "c": "01",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "02",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "03",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "04",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "06",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "09",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10A",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10B",
+     "exp": 7,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    }
+   ],
+   "actions": {
+    "open": 0,
+    "progress": 0,
+    "closed": 0
+   },
+   "contam": null,
+   "lastForm": "—"
+  },
+  {
+   "code": "330802",
+   "name": "GS Bisizi TSS",
+   "province": "Western",
+   "district": "Rubavu",
+   "levels": [
+    "S",
+    "T"
+   ],
+   "arm": 1,
+   "location": "",
+   "gps": false,
+   "weekly": [
+    {
+     "week": "2026-10-26",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-02",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-09",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-16",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-23",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-30",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-12-07",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "support": [],
+   "cefr": {},
+   "readiness": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "obs": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "quality": [
+    {
+     "c": "01",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "02",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "03",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "04",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "06",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "09",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10A",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10B",
+     "exp": 7,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    }
+   ],
+   "actions": {
+    "open": 0,
+    "progress": 0,
+    "closed": 0
+   },
+   "contam": null,
+   "lastForm": "—"
+  },
+  {
+   "code": "360501",
+   "name": "Giheke TSS",
+   "province": "Western",
+   "district": "Rusizi",
+   "levels": [
+    "S",
+    "T"
+   ],
+   "arm": 1,
+   "location": "",
+   "gps": false,
+   "weekly": [
+    {
+     "week": "2026-10-26",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-02",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-09",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-16",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-23",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-30",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-12-07",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "support": [],
+   "cefr": {},
+   "readiness": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "obs": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "quality": [
+    {
+     "c": "01",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "02",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "03",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "04",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "06",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "09",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10A",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10B",
+     "exp": 7,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    }
+   ],
+   "actions": {
+    "open": 0,
+    "progress": 0,
+    "closed": 0
+   },
+   "contam": null,
+   "lastForm": "—"
+  },
+  {
+   "code": "361107",
+   "name": "GS Mururu",
+   "province": "Western",
+   "district": "Rusizi",
+   "levels": [
+    "P",
+    "S"
+   ],
+   "arm": 1,
+   "location": "",
+   "gps": false,
+   "weekly": [
+    {
+     "week": "2026-10-26",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-02",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-09",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-16",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-23",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-30",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-12-07",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "support": [],
+   "cefr": {},
+   "readiness": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "obs": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "quality": [
+    {
+     "c": "01",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "02",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "03",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "04",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "06",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "09",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10A",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10B",
+     "exp": 7,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    }
+   ],
+   "actions": {
+    "open": 0,
+    "progress": 0,
+    "closed": 0
+   },
+   "contam": null,
+   "lastForm": "—"
+  },
+  {
+   "code": "320203",
+   "name": "GS Congo Nile",
+   "province": "Western",
+   "district": "Rutsiro",
+   "levels": [
+    "P",
+    "S"
+   ],
+   "arm": 1,
+   "location": "",
+   "gps": true,
+   "weekly": [
+    {
+     "week": "2026-10-26",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-02",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-09",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-16",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-23",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-11-30",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "week": "2026-12-07",
+     "planned": 0,
+     "taught": 0,
+     "forms": 0,
+     "textbook": 0,
+     "reached": [
+      0,
+      0
+     ],
+     "review": false,
+     "shortened": 0,
+     "cancelled": 0,
+     "behind": 0,
+     "classes": 0,
+     "skills": [
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "support": [],
+   "cefr": {},
+   "readiness": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "obs": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "quality": [
+    {
+     "c": "01",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "02",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "03",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "04",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "06",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "09",
+     "exp": 1,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10A",
+     "exp": 0,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    },
+    {
+     "c": "10B",
+     "exp": 7,
+     "rec": 0,
+     "ontime": 0,
+     "pass": null
+    }
+   ],
+   "actions": {
+    "open": 0,
+    "progress": 0,
+    "closed": 0
+   },
+   "contam": null,
+   "lastForm": "—",
+   "lastCpd": "2026-11-13"
+  }
+ ],
+ "pipeline": [
+  {
+   "k": "End-of-unit tests",
+   "by": "Teacher, school",
+   "sys": "CAMIS where available, else project MIS",
+   "st": "Not yet captured",
+   "c": "p-warn"
+  },
+  {
+   "k": "Term 1 exam",
+   "by": "School",
+   "sys": "CAMIS",
+   "st": "Via CAMIS API",
+   "c": "p-info"
+  },
+  {
+   "k": "Term 2 exam",
+   "by": "District",
+   "sys": "CAMIS",
+   "st": "Via CAMIS API",
+   "c": "p-info"
+  },
+  {
+   "k": "Term 3 exam",
+   "by": "NESA",
+   "sys": "CAMIS",
+   "st": "Via CAMIS API",
+   "c": "p-info"
+  },
+  {
+   "k": "CAMIS → dashboard API",
+   "by": "MINEDUC, NESA",
+   "sys": "API to be specified",
+   "st": "Not built",
+   "c": "p-bad"
+  },
+  {
+   "k": "Baseline proficiency test",
+   "by": "Trained assessors (Tool 01)",
+   "sys": "Kobo → project database",
+   "st": "Waiting for scores",
+   "c": "p-good"
+  }
+ ]
+}

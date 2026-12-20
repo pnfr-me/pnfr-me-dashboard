@@ -1,0 +1,46 @@
+name,label,province,district,sector,cell,village,school_location,school_ownership,school_category,school_level,day_boarding,school_gender,arm
+570905,570905 - GS Nyirarukobwa,Eastern,Bugesera,,,,,,,Primary; Lower secondary,,,1
+530702,530702 - GS Kiziguro TSS,Eastern,Gatsibo,,,,,,,Lower secondary; TVET,,,1
+540310,540310 - Institut Don Bosco Kabarondo TSS,Eastern,Kayonza,,,,,,,Lower secondary; TVET,,,1
+540705,540705 - GS Rwisirabo,Eastern,Kayonza,,,,,,,Primary; Lower secondary,,,1
+550813,550813 - Musaza TSS,Eastern,Kirehe,,,,,,,Lower secondary; TVET,,,1
+551204,551204 - GS Migongo TSS,Eastern,Kirehe,,,,,,,Lower secondary; TVET,,,1
+561001,561001 - EAV Gitwe TSS,Eastern,Ngoma,,,,,,,Lower secondary; TVET,,,1
+561205,561205 - GS Muhurire,Eastern,Ngoma,,,,,,,Primary; Lower secondary,,,1
+520629,520629 - GS Matimba,Eastern,Nyagatare,,,,,,,Primary; Lower secondary,,,1
+510704,510704 - GS Nkungu,Eastern,Rwamagana,,,,,,,Primary; Lower secondary,,,1
+121006,121006 - GS Rwankuba,Kigali City,Gasabo,,,,,,,Primary; Lower secondary,,,1
+121011,121011 - Gacuriro TSS,Kigali City,Gasabo,,,,,,,Lower secondary; TVET,,,1
+130208,130208 - GS Gatenga I,Kigali City,Kicukiro,,,,,,,Primary; Lower secondary,,,1
+110406,110406 - GS Kimisagara,Kigali City,Nyarugenge,,,,,,,Primary; Lower secondary,,,1
+440904,440904 - GS Kinoni,Northern,Burera,,,,,,,Primary; Lower secondary,,,1
+420909,420909 - GS Kageyo,Northern,Gakenke,,,,,,,Primary; Lower secondary,,,1
+451305,451305 - GS Nyinawimana,Northern,Gicumbi,,,,,,,Primary; Lower secondary,,,1
+430602,430602 - GS Kitabura TSS,Northern,Musanze,,,,,,,Lower secondary; TVET,,,1
+431008,431008 - GS Musanze I,Northern,Musanze,,,,,,,Primary; Lower secondary,,,1
+410810,410810 - Kisaro TSS,Northern,Rulindo,,,,,,,Lower secondary; TVET,,,1
+411504,411504 - GS Rukingu,Northern,Rulindo,,,,,,,Primary; Lower secondary,,,1
+220104,220104 - GS Gikonko Catholique,Southern,Gisagara,,,,,,,Primary; Lower secondary,,,1
+220108,220108 - Gikonko TSS,Southern,Gisagara,,,,,,,Lower secondary; TVET,,,1
+240203,240203 - GS Sovu,Southern,Huye,,,,,,,Primary; Lower secondary,,,1
+240504,240504 - GS Kinazi TSS,Southern,Huye,,,,,,,Lower secondary; TVET,,,1
+280903,280903 - GS Nyarubaka,Southern,Kamonyi,,,,,,,Primary; Lower secondary,,,1
+280906,280906 - GS Ruyanza TSS,Southern,Kamonyi,,,,,,,Lower secondary; TVET,,,1
+271205,271205 - GS Saint Etienne,Southern,Muhanga,,,,,,,Primary; Lower secondary,,,1
+251104,251104 - GS Mubuga,Southern,Nyamagabe,,,,,,,Primary; Lower secondary,,,1
+210209,210209 - GS Rwanamiza,Southern,Nyanza,,,,,,,Primary; Lower secondary,,,1
+210511,210511 - Nyanza TSS,Southern,Nyanza,,,,,,,Lower secondary; TVET,,,1
+231103,231103 - GS Mwoya,Southern,Nyaruguru,,,,,,,Primary; Lower secondary,,,1
+231105,231105 - Nyagisozi TSS,Southern,Nyaruguru,,,,,,,Lower secondary; TVET,,,1
+260910,260910 - GS Muhororo,Southern,Ruhango,,,,,,,Primary; Lower secondary,,,1
+310927,310927 - GS Rubengera,Western,Karongi,,,,,,,Primary; Lower secondary,,,1
+351102,351102 - GS Rususa,Western,Ngororero,,,,,,,Primary; Lower secondary,,,1
+340206,340206 - GS REGA ABPR TSS,Western,Nyabihu,,,,,,,Lower secondary; TVET,,,1
+341102,341102 - GS Rurembo TSS,Western,Nyabihu,,,,,,,Lower secondary; TVET,,,1
+370822,370822 - Mwezi TSS,Western,Nyamasheke,,,,,,,Lower secondary; TVET,,,1
+371010,371010 - GS Mbuga,Western,Nyamasheke,,,,,,,Primary; Lower secondary,,,1
+330432,330432 - GS Umubano,Western,Rubavu,,,,,,,Primary; Lower secondary,,,1
+330802,330802 - GS Bisizi TSS,Western,Rubavu,,,,,,,Lower secondary; TVET,,,1
+360501,360501 - Giheke TSS,Western,Rusizi,,,,,,,Lower secondary; TVET,,,1
+361107,361107 - GS Mururu,Western,Rusizi,,,,,,,Primary; Lower secondary,,,1
+320203,320203 - GS Congo Nile,Western,Rutsiro,,,,,,,Primary; Lower secondary,,,1
