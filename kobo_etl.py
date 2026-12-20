@@ -133,7 +133,7 @@ def report(forms, schools_csv, weeks=7, as_of=None):
     Only counts and SDMS codes are printed: no names, no teacher codes, no answers."""
     known = {r['name'] for r in csv.DictReader(open(schools_csv, encoding='utf-8'))}
     as_of = as_of or dt.date.today()
-    first = monday(as_of) - dt.timedelta(days=7 * weeks)
+    first = monday(as_of) - dt.timedelta(days=7 * 19)
     date_field = {'10A': 'lesson_date', '10B': 'week_start', '11': 'session_date'}
     print('\n=== Check: records per form ===')
     for form, recs in sorted(forms.items()):
@@ -158,8 +158,11 @@ def report(forms, schools_csv, weeks=7, as_of=None):
                 print(f'    WARNING: no field named {df} in this form version')
             else:
                 old = sum(1 for r in recs if r.get(df) and monday(r[df]) < first)
+                new = sum(1 for r in recs if r.get(df) and monday(r[df]) > monday(as_of))
+                if new:
+                    print(f'    {new} records dated after this week (check the date entered)')
                 if old:
-                    print(f'    {old} records dated before {first.isoformat()} (outside the {weeks} weeks shown)')
+                    print(f'    {old} records dated before {first.isoformat()} (outside the 20 weeks shown)')
     print('================================\n')
 
 
@@ -182,7 +185,12 @@ def build(schools_csv, forms, cefr_csv=None, weeks=7, as_of=None, verified_only=
     elif verified_only or public:
         verified_only = True
         forms = {k: [r for r in v if approved(r)] for k, v in forms.items()}
-    last_monday = monday(as_of) - dt.timedelta(days=7)          # last complete week
+    last_monday = monday(as_of)                                  # current week, so new forms show at once
+    dates = [monday(r[f]) for k, f in (('10A', 'lesson_date'), ('10B', 'week_start'))
+             for r in forms.get(k, []) if r.get(f)]
+    dates = [d for d in dates if d <= last_monday]
+    if dates:                                                    # cover the term from the first form, up to 20 weeks
+        weeks = max(weeks, min(20, (last_monday - min(dates)).days // 7 + 1))
     week_list = [last_monday - dt.timedelta(days=7 * i) for i in range(weeks - 1, -1, -1)]
     schools = {}
     for r in csv.DictReader(open(schools_csv, encoding='utf-8')):
@@ -212,6 +220,8 @@ def build(schools_csv, forms, cefr_csv=None, weeks=7, as_of=None, verified_only=
                 'cancelled': int(sum(num(x.get('lessons_cancelled')) or 0 for x in rows)),
                 'behind': sum(1 for x in rows if (num(x.get('unit_reached')) or 0) < (num(x.get('unit_planned')) or 0)),
                 'classes': len(rows),
+                'support': sorted({(r.get('support_topic') or 'Not specified').strip().capitalize()
+                                   for r in aw if r.get('support_need') in ('1', '2')}),
                 'skills': [sum(1 for r in aw if k in str(r.get('skill', '')).split()) for k in SKILLS]})
         recent = [r for r in a if r.get('lesson_date') and monday(r['lesson_date']) == last_monday]
         s['support'] = sorted({(r.get('support_topic') or 'Not specified').strip().capitalize()
