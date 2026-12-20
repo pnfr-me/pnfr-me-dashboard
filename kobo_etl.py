@@ -128,6 +128,41 @@ def load_forms(local_dir=None):
     return forms
 
 
+def report(forms, schools_csv, weeks=7, as_of=None):
+    """Print, in the GitHub Actions log, why records do or do not reach the dashboard.
+    Only counts and SDMS codes are printed: no names, no teacher codes, no answers."""
+    known = {r['name'] for r in csv.DictReader(open(schools_csv, encoding='utf-8'))}
+    as_of = as_of or dt.date.today()
+    first = monday(as_of) - dt.timedelta(days=7 * weeks)
+    date_field = {'10A': 'lesson_date', '10B': 'week_start', '11': 'session_date'}
+    print('\n=== Check: records per form ===')
+    for form, recs in sorted(forms.items()):
+        if not recs:
+            print(f'{form}: no submissions')
+            continue
+        codes = defaultdict(int)
+        for r in recs:
+            codes[str(r.get('school_code'))] += 1
+        ok = sum(n for c, n in codes.items() if c in known)
+        bad = {c: n for c, n in codes.items() if c not in known}
+        rej = sum(1 for r in recs if rejected(r))
+        line = f'{form}: {len(recs)} submissions, {ok} with a school code from the list, {rej} marked Not approved'
+        if 'school_code' not in recs[0]:
+            line += ' | WARNING: no field named school_code in this form version'
+        print(line)
+        if bad:
+            print(f'    codes not in the school list: ' + ', '.join(f'{c} ({n})' for c, n in sorted(bad.items())))
+        df = date_field.get(form)
+        if df:
+            if df not in recs[0]:
+                print(f'    WARNING: no field named {df} in this form version')
+            else:
+                old = sum(1 for r in recs if r.get(df) and monday(r[df]) < first)
+                if old:
+                    print(f'    {old} records dated before {first.isoformat()} (outside the {weeks} weeks shown)')
+    print('================================\n')
+
+
 def monday(d):
     d = dt.date.fromisoformat(str(d)[:10])
     return d - dt.timedelta(days=d.weekday())
@@ -307,7 +342,9 @@ if __name__ == '__main__':
     ap.add_argument('--public', action='store_true', help='verified, treatment schools only, no study group')
     ap.add_argument('--all-records', action='store_true', help='with --public: show records as soon as they are submitted, without waiting for approval (records marked "Not approved" stay out)')
     a = ap.parse_args()
-    data = build(a.schools, load_forms(a.local), a.cefr, verified_only=a.verified_only, public=a.public, all_records=a.all_records)
+    forms = load_forms(a.local)
+    report(forms, a.schools)
+    data = build(a.schools, forms, a.cefr, verified_only=a.verified_only, public=a.public, all_records=a.all_records)
     json.dump(data, open(a.out, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     if a.js:
         open(a.js, 'w', encoding='utf-8').write('window.DASHBOARD_DATA=' + json.dumps(data, ensure_ascii=False) + ';\n')
