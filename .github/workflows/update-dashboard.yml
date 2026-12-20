@@ -22,7 +22,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install requests
-      - name: Pull Kobo data (verified records only)
+      - name: Pull Kobo data (all submitted records)
         env:
           KOBO_URL: https://eu.kobotoolbox.org
           KOBO_TOKEN: ${{ secrets.KOBO_TOKEN }}
