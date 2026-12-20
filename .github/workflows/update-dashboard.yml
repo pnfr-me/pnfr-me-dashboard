@@ -1,0 +1,40 @@
+name: Update dashboard
+on:
+  schedule:
+    - cron: "5 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Pull Kobo data (verified records only)
+        env:
+          KOBO_URL: https://eu.kobotoolbox.org
+          KOBO_TOKEN: ${{ secrets.KOBO_TOKEN }}
+          KOBO_ASSETS: ${{ secrets.KOBO_ASSETS }}
+          SCHOOLS_CSV: ${{ secrets.SCHOOLS_CSV }}
+        run: |
+          mkdir -p site
+          if [ -n "$SCHOOLS_CSV" ]; then printf '%s\n' "$SCHOOLS_CSV" > schools.csv; fi
+          python kobo_etl.py --schools schools.csv --public --out site/dashboard_data.json --js site/dashboard_data.js
+          cp index.html site/
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v4
